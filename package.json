@@ -1,0 +1,42 @@
+{
+  "name": "stackshot",
+  "version": "0.1.0",
+  "description": "A macOS Electron screenshot utility with a persistent bottom-left shot stack.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "electron-builder",
+    "build:mac": "electron-builder --mac"
+  },
+  "keywords": [
+    "electron",
+    "screenshots",
+    "macos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "build": {
+    "appId": "com.local.stackshot",
+    "productName": "StackShot",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.utilities",
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "identity": null
+    }
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  }
+}
